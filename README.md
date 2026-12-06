@@ -267,5 +267,10 @@ This repository is a record of that learning process — the concepts I explore,
 **Course:** INT-333 – DevOps & Advanced Configuration Management  
 **Academic Session:** 2026–27  
 **Repository Type:** Personal Learning & Practical Documentation  
-**Focus Areas:** Configuration Management | Infrastructure Automation | IaC | Monitoring | Cloud Technologies
+**Focused Areas: Configuration Management | Infrastructure Automation | IaC | Monitoring | Cloud Technologies..
+
+BY
+~Kusmitha | 12315122 | section: K3O2313 | 
+
+Under the guidance of : Manpreet Kaur (UID: 31602).
 
