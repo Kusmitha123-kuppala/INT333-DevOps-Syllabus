@@ -272,5 +272,5 @@ This repository is a record of that learning process — the concepts I explore,
 BY
 ~Kusmitha | 12315122 | section: K3O2313 | 
 
-Under the guidance of : Manpreet Kaur (UID: 31602).
+Under the guidance of : Manpreet Kaur Mam(UID: 31602).
 
