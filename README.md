@@ -1,4 +1,4 @@
-# DEVOPS – INT-333
+# DEVOPS – INT-333 - SYLLABUS
 
 Course notes, useful commands, installation guides and lab practicals for **INT-333: DevOps / Advanced Configuration Management**.
 
